@@ -2,7 +2,7 @@
 
 FROM eclipse-temurin:21-jdk
 
-LABEL version="8.6"
+LABEL version="8.7"
 LABEL org.opencontainers.image.source="https://github.com/PaddyZockt/docker-allthemods10"
 LABEL org.opencontainers.image.description="All the Mods 10 Minecraft server that installs the newest server pack from CurseForge at start-up"
 
